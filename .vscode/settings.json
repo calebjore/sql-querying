@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Chinook DB",
+            "database": "${workspaceFolder:2_sql_querying}/data/chinook.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
